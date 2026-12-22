@@ -151,7 +151,7 @@
       "b2": {
         "urun": 36,
         "numune": [
-          "33.6",
+          33.6,
           33.6,
           33.6
         ]
@@ -671,11 +671,11 @@
     "id": "16-mm-g-80-zincir",
     "sourceFile": "16_MM_G-80_ZİNCİR_TEST_RAPORU",
     "kategori": "G80",
-    "parcaAdiSatir1": "Ø 16X45  MM",
+    "parcaAdiSatir1": "Ø 16X48  MM",
     "parcaAdiSatir2": "GRADE-80",
     "zincirOlculeri": {
       "d": {
-        "urun": 16,
+        "urun": 16.0,
         "numune": [
           15.8,
           15.8,
@@ -683,9 +683,9 @@
         ]
       },
       "t": {
-        "urun": 45,
+        "urun": 45.0,
         "numune": [
-          "48.1",
+          48.1,
           48.1,
           48.2
         ]
@@ -699,39 +699,39 @@
         ]
       },
       "b2": {
-        "urun": "52.8",
+        "urun": 52.8,
         "numune": [
-          "53.5",
-          "53.6",
-          "53.6"
+          53.5,
+          53.6,
+          53.6
         ]
       }
     },
-    "ilkBoyu": 44,
-    "sonBoyu": 45,
-    "denemeYuku": 125,
-    "malzeme": "20MnB4 (1.5525)",
-    "standart": "DIN 5684",
+    "ilkBoyu": 47.0,
+    "sonBoyu": 48.0,
+    "denemeYuku": 201.0,
+    "malzeme": "20MnB4",
+    "standart": "G-80",
     "kopmaYukuTablosu": [
       {
         "degerler": [
-          270,
-          269,
-          271
+          370,
+          369,
+          371
         ]
       },
       {
         "degerler": [
-          270,
-          269,
-          271
+          370,
+          369,
+          371
         ]
       },
       {
         "degerler": [
-          271,
-          268,
-          270
+          371,
+          368,
+          370
         ]
       }
     ],
@@ -762,13 +762,13 @@
     "kopmaBirimi": "Ton/kn",
     "aciklamaEk": "",
     "urunAdi": "16 mm G-80 Zincir",
-    "kopmaYukuTekli": 200.0,
+    "kopmaYukuTekli": 322.0,
     "kimyasalAnalizTablosu": [
       {
         "hucreler": [
           "C : 0,18-0,23",
           "Mn: 0,90-1.20",
-          "S  : 0.25",
+          "S : 0.25",
           "Mo:0,30",
           "Ni:0,40",
           "Mn:0,10"
@@ -777,10 +777,9 @@
       {
         "hucreler": [
           "Cu:0,25",
-          "P  : 0,025",
+          "P : 0,025",
           "Cr : 0.3",
-          "Fe :",
-          "Kalan"
+          "Fe : Kalan"
         ]
       }
     ]
@@ -1423,7 +1422,7 @@
     "sonBoyu": 18.5,
     "denemeYuku": 28.3,
     "malzeme": "20MnB4 (1.5525)",
-    "standart": "8  MM   G 80  ZİNCİR",
+    "standart": "G-80",
     "kopmaYukuTablosu": [
       {
         "degerler": [
@@ -1620,7 +1619,7 @@
     "sonBoyu": 24,
     "denemeYuku": 50.3,
     "malzeme": "20MnB4 (1.5525)",
-    "standart": "8X24 MM ÇELİK ZİNCİR",
+    "standart": "G-80",
     "kopmaYukuTablosu": [
       {
         "degerler": [
