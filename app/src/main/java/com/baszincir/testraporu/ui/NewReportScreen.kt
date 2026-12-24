@@ -104,7 +104,7 @@ fun NewReportScreen(vm: ReportViewModel) {
                     }
                 )
                 DropdownMenu(expanded = birimAcik, onDismissRequest = { birimAcik = false }) {
-                    listOf("Mt.", "Kg.").forEach {
+                    listOf("Mt.", "Kg.", "Adet").forEach {
                         DropdownMenuItem(text = { Text(it) }, onClick = { miktarBirim = it; birimAcik = false })
                     }
                 }
