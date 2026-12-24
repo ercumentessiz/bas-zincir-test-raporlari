@@ -202,7 +202,9 @@ object PdfGenerator {
         drawCellBorder(canvas, c2, y, right, y + infoRowH)
         labelValueInline(canvas, "SON BOYU:", fmt(p.sonBoyu), left + 4f, y + infoRowH / 2f + 3f)
         labelValueInline(canvas, "KOPMA YÜKÜ (kN):", fmt(p.kopmaYukuTekli), c1 + 4f, y + infoRowH / 2f + 3f)
-        labelValueBox(canvas, "STANDART:", p.standart, c2 + 4f, y, right - c2 - 8f, infoRowH)
+        // G-80 ve Çeki Zinciri ürünlerinde Standart her zaman "G-80" yazar (veritabanındaki eski değerden bağımsız).
+        val standartMetni = if (p.kategori in Product.G80_ACIKLAMA_KATEGORILERI) "G-80" else p.standart
+        labelValueBox(canvas, "STANDART:", standartMetni, c2 + 4f, y, right - c2 - 8f, infoRowH)
         y += infoRowH + 6f
 
         // ---- Malzemenin Kimyasal Analizi ----
